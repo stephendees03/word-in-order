@@ -1,0 +1,1 @@
+{"name": "The Word in Order", "short_name": "The Word", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f5f2e9", "theme_color": "#192b40", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}, {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}]}
